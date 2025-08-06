@@ -29,7 +29,7 @@ export default function DashboardPage() {
         <div className="flex justify-between items-center">
           <div>
             <h1 className="text-3xl font-bold">Dashboard</h1>
-            <p className="text-muted-foreground">Manage your scraped content and collections</p>
+            
           </div>
           <div className="flex gap-2">
             <Button onClick={exportItems} variant="outline">
