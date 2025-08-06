@@ -39,3 +39,14 @@ export interface Collection {
   updatedAt: Date
   itemCount: number
 }
+
+export interface Document {
+  id: string
+  name: string
+  type: string
+  size: string
+  content: string
+}
+
+
+export interface TeamMember {

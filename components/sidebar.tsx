@@ -8,8 +8,6 @@ import { LayoutDashboard, FolderOpen, Compass, MessageSquare, Settings, Brain } 
 
 const navigation = [
   { name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
-  { name: 'Collections', href: '/collections', icon: FolderOpen },
-  { name: 'Discover', href: '/discover', icon: Compass },
   { name: 'AI Chat', href: '/chat', icon: MessageSquare },
   { name: 'Settings', href: '/settings', icon: Settings },
 ]

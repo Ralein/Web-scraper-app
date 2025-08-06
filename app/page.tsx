@@ -57,9 +57,7 @@ export default function HomePage() {
               <Link href="/dashboard">
                 <Button variant="ghost">Dashboard</Button>
               </Link>
-              <Link href="/collections">
-                <Button variant="ghost">Collections</Button>
-              </Link>
+            
             </nav>
           </div>
         </div>
