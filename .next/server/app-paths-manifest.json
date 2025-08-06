@@ -1,0 +1,10 @@
+{
+  "/api/scrape/route": "app/api/scrape/route.js",
+  "/page": "app/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/discover/page": "app/discover/page.js",
+  "/collections/page": "app/collections/page.js",
+  "/collections/[id]/page": "app/collections/[id]/page.js",
+  "/chat/page": "app/chat/page.js",
+  "/settings/page": "app/settings/page.js"
+}
