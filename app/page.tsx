@@ -6,7 +6,7 @@ import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Alert, AlertDescription } from '@/components/ui/alert'
-import { Globe, Search, Download, Eye, Zap, Image, FileText, LinkIcon, AlertCircle, CheckCircle, Info } from 'lucide-react'
+import { Globe, Search, Download, Eye, Zap, Image, FileText, LinkIcon, AlertCircle, CheckCircle, Info, Play } from 'lucide-react'
 import { ScrapedContent } from '@/components/scraped-content'
 import { useWebScraper } from '@/hooks/use-web-scraper'
 import Link from 'next/link'
@@ -38,8 +38,8 @@ export default function HomePage() {
   const testUrls = [
     'https://example.com',
     'https://httpbin.org/html',
-    'https://jsonplaceholder.typicode.com',
-    'https://httpstat.us/200'
+    'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+    'https://youtu.be/jNQXAC9IVRw'
   ]
 
   return (
@@ -51,13 +51,12 @@ export default function HomePage() {
             <div className="flex items-center space-x-2">
               <Globe className="h-8 w-8 text-blue-600" />
               <h1 className="text-2xl font-bold">Flipd</h1>
-              <Badge variant="secondary">Web Scraper</Badge>
+              <Badge variant="secondary">Web Scraper + YouTube</Badge>
             </div>
             <nav className="flex items-center space-x-4">
               <Link href="/dashboard">
                 <Button variant="ghost">Dashboard</Button>
               </Link>
-            
             </nav>
           </div>
         </div>
@@ -66,10 +65,10 @@ export default function HomePage() {
       <div className="container mx-auto px-4 py-8">
         {/* Hero Section */}
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold mb-4">Extract Content from Any Website</h2>
+          <h2 className="text-4xl font-bold mb-4">Extract Content from Any Website or YouTube Video</h2>
           <p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
             Paste any URL to extract text, images, metadata, and design elements. 
-            Organize and analyze web content with AI-powered insights.
+            For YouTube videos, get transcripts and video information with AI-powered insights.
           </p>
 
           {/* URL Input */}
@@ -78,7 +77,7 @@ export default function HomePage() {
               <div className="relative flex-1">
                 <LinkIcon className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                 <Input
-                  placeholder="Enter website URL (e.g., https://example.com)"
+                  placeholder="Enter website URL or YouTube link (e.g., https://youtube.com/watch?v=...)"
                   value={url}
                   onChange={(e) => setUrl(e.target.value)}
                   onKeyPress={handleKeyPress}
@@ -95,7 +94,7 @@ export default function HomePage() {
                 {isLoading ? (
                   <>
                     <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-white mr-2" />
-                    Scraping...
+                    {url.includes('youtube.com') || url.includes('youtu.be') ? 'Extracting...' : 'Scraping...'}
                   </>
                 ) : (
                   <>
@@ -117,8 +116,10 @@ export default function HomePage() {
                     size="sm"
                     onClick={() => setUrl(testUrl)}
                     disabled={isLoading}
+                    className="flex items-center space-x-1"
                   >
-                    {testUrl.replace('https://', '')}
+                    {testUrl.includes('youtube') && <Play className="h-3 w-3" />}
+                    <span>{testUrl.replace('https://', '').substring(0, 20)}...</span>
                   </Button>
                 ))}
               </div>
@@ -141,24 +142,24 @@ export default function HomePage() {
 
             <Card className="text-center">
               <CardHeader className="pb-3">
-                <Image className="h-8 w-8 mx-auto text-green-600 mb-2" />
-                <CardTitle className="text-lg">Image Capture</CardTitle>
+                <Play className="h-8 w-8 mx-auto text-red-600 mb-2" />
+                <CardTitle className="text-lg">YouTube Transcripts</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
-                  Download all images with metadata and alt text
+                  Extract video transcripts, metadata, and video information
                 </p>
               </CardContent>
             </Card>
 
             <Card className="text-center">
               <CardHeader className="pb-3">
-                <Zap className="h-8 w-8 mx-auto text-purple-600 mb-2" />
-                <CardTitle className="text-lg">AI Analysis</CardTitle>
+                <Image className="h-8 w-8 mx-auto text-green-600 mb-2" />
+                <CardTitle className="text-lg">Image Capture</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground">
-                  Get AI-powered insights and content summaries
+                  Download all images with metadata and alt text
                 </p>
               </CardContent>
             </Card>
@@ -182,7 +183,7 @@ export default function HomePage() {
           <Alert className="mb-8 border-red-200 bg-red-50 dark:border-red-800 dark:bg-red-950">
             <AlertCircle className="h-4 w-4" />
             <AlertDescription className="text-red-600 dark:text-red-400">
-              <strong>Scraping Failed:</strong> {error}
+              <strong>Extraction Failed:</strong> {error}
             </AlertDescription>
           </Alert>
         )}
@@ -192,7 +193,11 @@ export default function HomePage() {
           <Alert className="mb-8 border-green-200 bg-green-50 dark:border-green-800 dark:bg-green-950">
             <CheckCircle className="h-4 w-4" />
             <AlertDescription className="text-green-600 dark:text-green-400">
-              <strong>Success!</strong> Content extracted from {new URL(scrapedData.url).hostname}
+              <strong>Success!</strong> Content extracted from {
+                scrapedData.isYouTubeVideo 
+                  ? `YouTube video: ${scrapedData.title}`
+                  : new URL(scrapedData.url).hostname
+              }
             </AlertDescription>
           </Alert>
         )}
@@ -202,8 +207,8 @@ export default function HomePage() {
           <Alert className="mb-8">
             <Info className="h-4 w-4" />
             <AlertDescription>
-              <strong>Note:</strong> Some websites may block scraping requests. If you encounter issues, 
-              try the test URLs above or websites that allow automated access.
+              <strong>Supported Content:</strong> Regular websites, YouTube videos (with transcript extraction), 
+              and most public web pages. Some sites may block scraping requests.
             </AlertDescription>
           </Alert>
         )}
@@ -216,10 +221,13 @@ export default function HomePage() {
         {/* Ready State */}
         {!scrapedData && !isLoading && (
           <div className="text-center py-12">
-            <Globe className="h-16 w-16 mx-auto text-muted-foreground mb-4" />
+            <div className="flex justify-center space-x-4 mb-4">
+              <Globe className="h-16 w-16 text-muted-foreground" />
+
+            </div>
             <h3 className="text-xl font-semibold mb-2">Ready to Extract Content</h3>
             <p className="text-muted-foreground">
-              Enter a website URL above to start extracting content, images, and metadata
+              Enter a website URL or YouTube link above to start extracting content, transcripts, images, and metadata
             </p>
           </div>
         )}

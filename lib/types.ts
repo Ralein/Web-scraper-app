@@ -14,6 +14,14 @@ export interface ScrapedData {
   keywords: string[]
   scrapedAt: Date
   isFavorite: boolean
+  // YouTube-specific fields
+  isYouTubeVideo?: boolean
+  videoId?: string
+  duration?: number | null
+  viewCount?: number | null
+  publishDate?: string | null
+  transcript?: string | null
+  transcriptError?: string | null
 }
 
 export interface ImageData {
@@ -39,14 +47,3 @@ export interface Collection {
   updatedAt: Date
   itemCount: number
 }
-
-export interface Document {
-  id: string
-  name: string
-  type: string
-  size: string
-  content: string
-}
-
-
-export interface TeamMember {
