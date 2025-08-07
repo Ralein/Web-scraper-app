@@ -12,13 +12,7 @@ export function Topbar() {
     <div className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="flex h-16 items-center px-6">
         <div className="flex-1 flex items-center space-x-4">
-          <div className="relative max-w-md">
-            <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-            <Input
-              placeholder="Search collections, documents..."
-              className="pl-10 w-full"
-            />
-          </div>
+          
         </div>
         
         <div className="flex items-center space-x-4">
