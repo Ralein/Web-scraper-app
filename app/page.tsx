@@ -6,7 +6,7 @@ import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Alert, AlertDescription } from '@/components/ui/alert'
-import { Globe, Search, Download, Eye, Zap, Image, FileText, LinkIcon, AlertCircle, CheckCircle, Info, Play } from 'lucide-react'
+import { Globe, Search, Download, Eye, Zap, Image, FileText, LinkIcon, AlertCircle, CheckCircle, Info, Play, Brain } from 'lucide-react'
 import { ScrapedContent } from '@/components/scraped-content'
 import { useWebScraper } from '@/hooks/use-web-scraper'
 import Link from 'next/link'
@@ -49,7 +49,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-              <Globe className="h-8 w-8 text-blue-600" />
+              <Brain className="h-8 w-8 text-blue-600" />
               <h1 className="text-2xl font-bold">Flipd</h1>
               <Badge variant="secondary">Web Scraper + YouTube</Badge>
             </div>

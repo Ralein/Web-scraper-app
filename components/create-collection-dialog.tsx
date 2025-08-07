@@ -130,9 +130,7 @@ export function CreateCollectionDialog({ open, onOpenChange }: CreateCollectionD
           <Button variant="outline" onClick={() => onOpenChange(false)}>
             Cancel
           </Button>
-          <Button onClick={handleCreate} disabled={!title.trim()}>
-            Create Collection
-          </Button>
+         
         </DialogFooter>
       </DialogContent>
     </Dialog>
