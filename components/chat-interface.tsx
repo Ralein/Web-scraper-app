@@ -671,7 +671,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
                           className={cn(
                             "relative rounded-2xl p-4 shadow-sm transition-all duration-200",
                             message.role === 'user'
-                              ? 'bg-gradient-to-br from-emerald-500 to-teal-600 text-white ml-auto'
+                              ? 'bg-gradient-to-br from-black to-black text-white ml-auto' //user message
                               : message.error 
                                 ? 'bg-red-50 dark:bg-red-950/20 border border-red-200 dark:border-red-800/30'
                                 : 'bg-muted dark:bg-muted/50 border border-border/50 dark:border-border/50'
@@ -707,9 +707,9 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
                                 title="Copy message"
                               >
                                 {copiedMessageId === message.id ? (
-                                  <Check className="h-3 w-3 text-green-600" />
+                                  <Check className="h-3 w-3 text-white" />
                                 ) : (
-                                  <Copy className="h-3 w-3 text-slate-500" />
+                                  <Copy className="h-3 w-3 text-white" />
                                 )}
                               </Button>
                             )}
