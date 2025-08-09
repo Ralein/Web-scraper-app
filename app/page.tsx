@@ -50,7 +50,7 @@ export default function HomePage() {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
               <Brain className="h-8 w-8" />
-              <h1 className="text-2xl font-bold">Flipd</h1>
+              <h1 className="text-2xl font-bold font-['Bricolage_Grotesque']">Flipd</h1>
               <Badge variant="info">Web Scraper + YouTube</Badge>
             </div>
             <nav className="flex items-center space-x-4">
