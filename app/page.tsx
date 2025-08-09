@@ -43,15 +43,15 @@ export default function HomePage() {
   ]
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 dark:from-black dark:to-black">
       {/* Header */}
-      <header className="border-b bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm sticky top-0 z-50">
+      <header className="border-b bg-white/80 dark:bg-black/10 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-2">
-              <Brain className="h-8 w-8 text-blue-600" />
+              <Brain className="h-8 w-8" />
               <h1 className="text-2xl font-bold">Flipd</h1>
-              <Badge variant="secondary">Web Scraper + YouTube</Badge>
+              <Badge variant="info">Web Scraper + YouTube</Badge>
             </div>
             <nav className="flex items-center space-x-4">
               <Link href="/dashboard">
@@ -126,15 +126,15 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Features */}
-          <div className="grid md:grid-cols-4 gap-6 mb-12">
+           {/* Features */}
+             <div className="grid md:grid-cols-4 gap-6 mb-12">
             <Card className="text-center">
               <CardHeader className="pb-3">
-                <FileText className="h-8 w-8 mx-auto text-blue-600 mb-2" />
+                <FileText className="h-8 w-8 mx-auto mb-2" />
                 <CardTitle className="text-lg">Text Extraction</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">
+                <p className="text-sm text-feature">
                   Extract and organize all text content, headings, and paragraphs
                 </p>
               </CardContent>
@@ -142,11 +142,11 @@ export default function HomePage() {
 
             <Card className="text-center">
               <CardHeader className="pb-3">
-                <Play className="h-8 w-8 mx-auto text-red-600 mb-2" />
+                <Play className="h-8 w-8 mx-auto mb-2" />
                 <CardTitle className="text-lg">YouTube Transcripts</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">
+                <p className="text-sm text-feature">
                   Extract video transcripts, metadata, and video information
                 </p>
               </CardContent>
@@ -154,11 +154,11 @@ export default function HomePage() {
 
             <Card className="text-center">
               <CardHeader className="pb-3">
-                <Image className="h-8 w-8 mx-auto text-green-600 mb-2" />
+                <Image className="h-8 w-8 mx-auto mb-2" />
                 <CardTitle className="text-lg">Image Capture</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">
+                <p className="text-sm text-feature">
                   Download all images with metadata and alt text
                 </p>
               </CardContent>
@@ -166,11 +166,11 @@ export default function HomePage() {
 
             <Card className="text-center">
               <CardHeader className="pb-3">
-                <Download className="h-8 w-8 mx-auto text-orange-600 mb-2" />
+                <Download className="h-8 w-8 mx-auto mb-2" />
                 <CardTitle className="text-lg">Export Options</CardTitle>
-              </CardHeader>
+              </CardHeader> 
               <CardContent>
-                <p className="text-sm text-muted-foreground">
+                <p className="text-sm text-feature">
                   Export to PDF, JSON, or save to collections
                 </p>
               </CardContent>
@@ -222,7 +222,7 @@ export default function HomePage() {
         {!scrapedData && !isLoading && (
           <div className="text-center py-12">
             <div className="flex justify-center space-x-4 mb-4">
-              <Globe className="h-16 w-16 text-muted-foreground" />
+              <Globe className="h-16 w-16" />
 
             </div>
             <h3 className="text-xl font-semibold mb-2">Ready to Extract Content</h3>
