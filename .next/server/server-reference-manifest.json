@@ -2,49 +2,34 @@
   "node": {
     "7f8755e66b4d022db92330aab9740b9711999a0c74": {
       "workers": {
-        "app/chat/[id]/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fralein%2FDesktop%2FProject%2Fflipd-app%2Flib%2Fai.ts%22%2C%5B%7B%22id%22%3A%227f8755e66b4d022db92330aab9740b9711999a0c74%22%2C%22exportedName%22%3A%22classifyMood%22%7D%2C%7B%22id%22%3A%227f8a75113c10c00c5f364922114e9b9aeb513b5502%22%2C%22exportedName%22%3A%22chatWithDocuments%22%7D%2C%7B%22id%22%3A%227fea30abf0576d72f47390a92a70ffeb3780959755%22%2C%22exportedName%22%3A%22generateSummary%22%7D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        },
         "app/chat/page": {
           "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fralein%2FDesktop%2FProject%2Fflipd-app%2Flib%2Fai.ts%22%2C%5B%7B%22id%22%3A%227f8755e66b4d022db92330aab9740b9711999a0c74%22%2C%22exportedName%22%3A%22classifyMood%22%7D%2C%7B%22id%22%3A%227f8a75113c10c00c5f364922114e9b9aeb513b5502%22%2C%22exportedName%22%3A%22chatWithDocuments%22%7D%2C%7B%22id%22%3A%227fea30abf0576d72f47390a92a70ffeb3780959755%22%2C%22exportedName%22%3A%22generateSummary%22%7D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
       "layer": {
-        "app/chat/[id]/page": "action-browser",
         "app/chat/page": "action-browser"
       }
     },
     "7f8a75113c10c00c5f364922114e9b9aeb513b5502": {
       "workers": {
-        "app/chat/[id]/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fralein%2FDesktop%2FProject%2Fflipd-app%2Flib%2Fai.ts%22%2C%5B%7B%22id%22%3A%227f8755e66b4d022db92330aab9740b9711999a0c74%22%2C%22exportedName%22%3A%22classifyMood%22%7D%2C%7B%22id%22%3A%227f8a75113c10c00c5f364922114e9b9aeb513b5502%22%2C%22exportedName%22%3A%22chatWithDocuments%22%7D%2C%7B%22id%22%3A%227fea30abf0576d72f47390a92a70ffeb3780959755%22%2C%22exportedName%22%3A%22generateSummary%22%7D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        },
         "app/chat/page": {
           "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fralein%2FDesktop%2FProject%2Fflipd-app%2Flib%2Fai.ts%22%2C%5B%7B%22id%22%3A%227f8755e66b4d022db92330aab9740b9711999a0c74%22%2C%22exportedName%22%3A%22classifyMood%22%7D%2C%7B%22id%22%3A%227f8a75113c10c00c5f364922114e9b9aeb513b5502%22%2C%22exportedName%22%3A%22chatWithDocuments%22%7D%2C%7B%22id%22%3A%227fea30abf0576d72f47390a92a70ffeb3780959755%22%2C%22exportedName%22%3A%22generateSummary%22%7D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
       "layer": {
-        "app/chat/[id]/page": "action-browser",
         "app/chat/page": "action-browser"
       }
     },
     "7fea30abf0576d72f47390a92a70ffeb3780959755": {
       "workers": {
-        "app/chat/[id]/page": {
-          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fralein%2FDesktop%2FProject%2Fflipd-app%2Flib%2Fai.ts%22%2C%5B%7B%22id%22%3A%227f8755e66b4d022db92330aab9740b9711999a0c74%22%2C%22exportedName%22%3A%22classifyMood%22%7D%2C%7B%22id%22%3A%227f8a75113c10c00c5f364922114e9b9aeb513b5502%22%2C%22exportedName%22%3A%22chatWithDocuments%22%7D%2C%7B%22id%22%3A%227fea30abf0576d72f47390a92a70ffeb3780959755%22%2C%22exportedName%22%3A%22generateSummary%22%7D%5D%5D%5D&__client_imported__=true!",
-          "async": false
-        },
         "app/chat/page": {
           "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fralein%2FDesktop%2FProject%2Fflipd-app%2Flib%2Fai.ts%22%2C%5B%7B%22id%22%3A%227f8755e66b4d022db92330aab9740b9711999a0c74%22%2C%22exportedName%22%3A%22classifyMood%22%7D%2C%7B%22id%22%3A%227f8a75113c10c00c5f364922114e9b9aeb513b5502%22%2C%22exportedName%22%3A%22chatWithDocuments%22%7D%2C%7B%22id%22%3A%227fea30abf0576d72f47390a92a70ffeb3780959755%22%2C%22exportedName%22%3A%22generateSummary%22%7D%5D%5D%5D&__client_imported__=true!",
           "async": false
         }
       },
       "layer": {
-        "app/chat/[id]/page": "action-browser",
         "app/chat/page": "action-browser"
       }
     }
