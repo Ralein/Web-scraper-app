@@ -580,7 +580,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
 
       {/* Main Chat Area */}
       <div className="flex-1 flex flex-col min-w-0 max-w-full">
-        <div className="h-full flex flex-col bg-background/70 dark:bg-card/70 backdrop-blur-md border border-border/50 dark:border-border/50 shadow-xl rounded-none lg:rounded-l-2xl overflow-hidden">
+        <div className="h-full flex flex-col bg-background/70 dark:bg-card/70 backdrop-blur-md border border-border/50 dark:border-border/50 shadow-xl rounded-none overflow-hidden">
           {/* Header */}
           <div className="flex items-center justify-between p-4 border-b border-border/50 dark:border-border/50 bg-background/80 dark:bg-card/80 backdrop-blur-sm">
 
@@ -795,7 +795,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
                   </Button>
                 </div>
                 <div className="text-xs text-muted-foreground dark:text-muted-foreground mt-3 text-center">
-                  Press <kbd className="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-xs font-mono">Enter</kbd> to send, <kbd className="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 rounded text-xs font-mono">Shift+Enter</kbd> for new line
+                  Press <kbd className="px-1.5 py-0.5 bg-muted dark:bg-secondary rounded text-xs font-mono">Enter</kbd> to send, <kbd className="px-1.5 py-0.5 bg-muted dark:bg-secondary rounded text-xs font-mono">Shift+Enter</kbd> for new line
                 </div>
               </div>
             </div>
@@ -816,7 +816,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
             </DialogDescription>
           </DialogHeader>
           <div className="space-y-4">
-            <div className="flex items-center space-x-2 p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border">
+            <div className="flex items-center space-x-2 p-3 bg-input dark:bg-input/50 rounded-lg border">
               <Input 
                 value={shareUrl} 
                 readOnly 
