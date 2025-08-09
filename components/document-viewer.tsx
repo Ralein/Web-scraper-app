@@ -6,7 +6,13 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { ScrollArea } from '@/components/ui/scroll-area'
 import { FileText, Download, Eye, Upload } from 'lucide-react'
-import type { Document } from '@/lib/types'
+interface Document {
+  id: string
+  name: string
+  type: string
+  size: string
+  content?: string
+}
 
 interface DocumentViewerProps {
   documents: Document[]
