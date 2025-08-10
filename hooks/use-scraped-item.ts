@@ -10,7 +10,7 @@ export function useScrapedItem(id: string) {
   useEffect(() => {
     const loadItem = () => {
       try {
-        const saved = localStorage.getItem('flipd-scraped-content')
+        const saved = localStorage.getItem('WebScraper-scraped-content')
         if (saved) {
           const items: ScrapedData[] = JSON.parse(saved)
           const foundItem = items.find(item => item.id === id)
@@ -36,11 +36,11 @@ export function useScrapedItem(id: string) {
 
     // Update in localStorage
     try {
-      const saved = localStorage.getItem('flipd-scraped-content')
+      const saved = localStorage.getItem('WebScraper-scraped-content')
       if (saved) {
         const items: ScrapedData[] = JSON.parse(saved)
         const updatedItems = items.map(i => i.id === id ? updated : i)
-        localStorage.setItem('flipd-scraped-content', JSON.stringify(updatedItems))
+        localStorage.setItem('WebScraper-scraped-content', JSON.stringify(updatedItems))
       }
     } catch (error) {
       console.error('Failed to update favorite status:', error)
@@ -51,11 +51,11 @@ export function useScrapedItem(id: string) {
     if (!item) return
 
     try {
-      const saved = localStorage.getItem('flipd-scraped-content')
+      const saved = localStorage.getItem('WebScraper-scraped-content')
       if (saved) {
         const items: ScrapedData[] = JSON.parse(saved)
         const filtered = items.filter(i => i.id !== id)
-        localStorage.setItem('flipd-scraped-content', JSON.stringify(filtered))
+        localStorage.setItem('WebScraper-scraped-content', JSON.stringify(filtered))
       }
     } catch (error) {
       console.error('Failed to delete item:', error)

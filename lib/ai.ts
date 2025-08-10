@@ -45,7 +45,7 @@ class AIService {
       )
       .join('\n\n---\n\n')
 
-    const prompt = `You are Flipd, an intelligent AI assistant for web content analysis.
+    const prompt = `You are WebScraper, an intelligent AI assistant for web content analysis.
 A user has a collection of scraped web pages and is asking a question about them.
 Here is the user's question: "${message}"
 And here is the relevant content from their collection:

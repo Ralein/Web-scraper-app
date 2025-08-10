@@ -10,7 +10,7 @@ const bricolage = BricolageGrotesque({
 })
 
 export const metadata: Metadata = {
-  title: 'Flipd - Content Management & Discovery',
+  title: 'WebScraper - Content Management & Discovery',
   description: 'Advanced content management and discovery platform with AI integration',
   manifest: '/manifest.json',
 }

@@ -10,7 +10,7 @@ export function useCollections() {
   useEffect(() => {
     const loadCollections = () => {
       try {
-        const saved = localStorage.getItem('flipd-collections')
+        const saved = localStorage.getItem('WebScraper-collections')
         if (saved) {
           setCollections(JSON.parse(saved))
         }
@@ -34,13 +34,13 @@ export function useCollections() {
     
     const updated = [newCollection, ...collections]
     setCollections(updated)
-    localStorage.setItem('flipd-collections', JSON.stringify(updated))
+    localStorage.setItem('WebScraper-collections', JSON.stringify(updated))
   }
 
   const deleteCollection = (id: string) => {
     const updated = collections.filter(c => c.id !== id)
     setCollections(updated)
-    localStorage.setItem('flipd-collections', JSON.stringify(updated))
+    localStorage.setItem('WebScraper-collections', JSON.stringify(updated))
   }
 
   return {

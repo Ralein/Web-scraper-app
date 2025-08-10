@@ -3,7 +3,7 @@
 const fs = require('fs')
 const path = require('path')
 
-console.log('🚀 Setting up Flipd app...')
+console.log('🚀 Setting up WebScraper app...')
 
 // Create necessary directories
 const directories = [

@@ -10,7 +10,7 @@ export function useScrapedContent() {
   useEffect(() => {
     const loadScrapedContent = () => {
       try {
-        const saved = localStorage.getItem('flipd-scraped-content')
+        const saved = localStorage.getItem('WebScraper-scraped-content')
         if (saved) {
           setScrapedItems(JSON.parse(saved))
         }
@@ -27,7 +27,7 @@ export function useScrapedContent() {
   const deleteItem = (id: string) => {
     const updated = scrapedItems.filter(item => item.id !== id)
     setScrapedItems(updated)
-    localStorage.setItem('flipd-scraped-content', JSON.stringify(updated))
+    localStorage.setItem('WebScraper-scraped-content', JSON.stringify(updated))
   }
 
   const toggleFavorite = (id: string) => {
@@ -35,7 +35,7 @@ export function useScrapedContent() {
       item.id === id ? { ...item, isFavorite: !item.isFavorite } : item
     )
     setScrapedItems(updated)
-    localStorage.setItem('flipd-scraped-content', JSON.stringify(updated))
+    localStorage.setItem('WebScraper-scraped-content', JSON.stringify(updated))
   }
 
   const exportItems = () => {
@@ -44,7 +44,7 @@ export function useScrapedContent() {
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = `flipd-scraped-content-${new Date().toISOString().split('T')[0]}.json`
+    a.download = `WebScraper-scraped-content-${new Date().toISOString().split('T')[0]}.json`
     a.click()
     URL.revokeObjectURL(url)
   }

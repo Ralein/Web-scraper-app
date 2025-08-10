@@ -1,6 +1,6 @@
 {
-  "name": "Flipd - Content Management & Discovery",
-  "short_name": "Flipd",
+  "name": "WebScraper - Content Management & Discovery",
+  "short_name": "FliWebScraperpd",
   "description": "Advanced content management and discovery platform with AI integration",
   "start_url": "/",
   "display": "standalone",

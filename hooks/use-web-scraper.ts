@@ -19,9 +19,9 @@ export function useWebScraper() {
       setScrapedData(data)
       
       // Save to localStorage
-      const existingData = JSON.parse(localStorage.getItem('flipd-scraped-content') || '[]')
+      const existingData = JSON.parse(localStorage.getItem('WebScraper-scraped-content') || '[]')
       existingData.unshift(data)
-      localStorage.setItem('flipd-scraped-content', JSON.stringify(existingData.slice(0, 100))) // Keep only last 100
+      localStorage.setItem('WebScraper-scraped-content', JSON.stringify(existingData.slice(0, 100))) // Keep only last 100
       
     } catch (err) {
       let errorMessage = 'Failed to scrape website'
