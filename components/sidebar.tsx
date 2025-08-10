@@ -20,7 +20,7 @@ export function Sidebar() {
       <div className="p-6">
         <Link href="/" className="flex items-center space-x-2">
           <Brain className="h-8 w-8 text-primary" />
-          <span className="text-2xl font-bold">Flipd</span>
+          <span className="text-2xl font-bold">WebScraper</span>
         </Link>
       </div>
       

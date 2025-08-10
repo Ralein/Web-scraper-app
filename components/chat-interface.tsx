@@ -75,7 +75,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
   // Load chat sessions from localStorage on component mount
   const loadChatSessions = useCallback(() => {
     try {
-      const saved = localStorage.getItem('flipd-chat-sessions')
+      const saved = localStorage.getItem('WebScraper-chat-sessions')
       if (saved) {
         const parsedSessions: ChatSession[] = JSON.parse(saved).map((session: any) => ({
           ...session,
@@ -100,7 +100,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
           messages: [
             {
               id: '1',
-              content: "Hello! I'm Flipd's AI assistant. I can help you analyze your documents, answer questions, and provide insights. What would you like to know?",
+              content: "Hello! I'm WebScraper's AI assistant. I can help you analyze your documents, answer questions, and provide insights. What would you like to know?",
               role: 'assistant',
               timestamp: new Date()
             }
@@ -110,7 +110,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
         }
         setChatSessions([defaultChat])
         setActiveChatId('1')
-        localStorage.setItem('flipd-chat-sessions', JSON.stringify([defaultChat]))
+        localStorage.setItem('WebScraper-chat-sessions', JSON.stringify([defaultChat]))
       }
     } catch (error) {
       console.error('Failed to load chat sessions:', error)
@@ -121,7 +121,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
         messages: [
           {
             id: '1',
-            content: "Hello! I'm Flipd's AI assistant. I can help you analyze your documents, answer questions, and provide insights. What would you like to know?",
+            content: "Hello! I'm WebScraper's AI assistant. I can help you analyze your documents, answer questions, and provide insights. What would you like to know?",
             role: 'assistant',
             timestamp: new Date()
           }
@@ -142,7 +142,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
   useEffect(() => {
     if (chatSessions.length > 0) {
       try {
-        localStorage.setItem('flipd-chat-sessions', JSON.stringify(chatSessions))
+        localStorage.setItem('WebScraper-chat-sessions', JSON.stringify(chatSessions))
       } catch (error) {
         console.error('Failed to save chat sessions:', error)
       }
@@ -207,7 +207,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
       messages: [
         {
           id: Date.now().toString(),
-          content: "Hello! I'm Flipd's AI assistant. I can help you analyze your documents, answer questions, and provide insights. What would you like to know?",
+          content: "Hello! I'm WebScraper's AI assistant. I can help you analyze your documents, answer questions, and provide insights. What would you like to know?",
           role: 'assistant',
           timestamp: new Date()
         }
@@ -636,7 +636,7 @@ export function ChatInterface({ collectionId }: ChatInterfaceProps) {
                       </Avatar>
                     </div>
                     <h3 className="text-xl font-semibold text-foreground dark:text-foreground mb-2">
-                      Welcome to Flipd AI
+                      Welcome to WebScraper AI
                     </h3>
                     <p className="text-muted-foreground dark:text-muted-foreground">
                       I'm here to help you analyze documents and answer questions. How can I assist you today?

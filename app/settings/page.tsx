@@ -101,7 +101,7 @@ export default function SettingsPage() {
             <Card>
               <CardHeader>
                 <CardTitle>Appearance</CardTitle>
-                <CardDescription>Customize how Flipd looks and feels</CardDescription>
+                <CardDescription>Customize how WebScraper looks and feels</CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-center justify-between">
@@ -132,7 +132,7 @@ export default function SettingsPage() {
                 <div className="flex items-center justify-between">
                   <div>
                     <Label>Analytics</Label>
-                    <p className="text-sm text-muted-foreground">Help improve Flipd with usage data</p>
+                    <p className="text-sm text-muted-foreground">Help improve WebScraper with usage data</p>
                   </div>
                   <Switch />
                 </div>

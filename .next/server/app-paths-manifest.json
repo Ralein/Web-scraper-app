@@ -1,7 +1,7 @@
 {
-  "/api/scrape/route": "app/api/scrape/route.js",
   "/page": "app/page.js",
   "/dashboard/page": "app/dashboard/page.js",
   "/chat/page": "app/chat/page.js",
+  "/scrape/[id]/page": "app/scrape/[id]/page.js",
   "/settings/page": "app/settings/page.js"
 }

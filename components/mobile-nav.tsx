@@ -26,7 +26,7 @@ export function MobileNav({ sidebarOpen, setSidebarOpen }: MobileNavProps) {
       <div className="flex items-center justify-between p-4">
         <Link href="/" className="flex items-center space-x-2">
           <Brain className="h-6 w-6 text-primary" />
-          <span className="text-xl font-bold">Flipd</span>
+          <span className="text-xl font-bold">WebScraper</span>
         </Link>
         
         <Sheet open={sidebarOpen} onOpenChange={setSidebarOpen}>
@@ -39,7 +39,7 @@ export function MobileNav({ sidebarOpen, setSidebarOpen }: MobileNavProps) {
             <div className="py-6">
               <Link href="/" className="flex items-center space-x-2 mb-6">
                 <Brain className="h-8 w-8 text-primary" />
-                <span className="text-2xl font-bold">Flipd</span>
+                <span className="text-2xl font-bold">WebScraper</span>
               </Link>
               
               <nav className="space-y-2">
